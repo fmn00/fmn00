@@ -34,4 +34,6 @@ I use AI coding tools, and I review and test what I ship.
 
 ## Work with me
 
-[Hire me on Upwork](https://www.upwork.com/freelancers/farrukhnasir)
+[Hire me on Upwork](https://www.upwork.com/freelancers/farrukhnasir)<br>
+[LinkedIn](https://www.linkedin.com/in/fmn00)<br>
+[frrkh00@gmail.com](mailto:frrkh00@gmail.com)
