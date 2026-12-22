@@ -1,11 +1,11 @@
 <a href="mailto:frrkh00@gmail.com"><picture>
-  <source media="(max-width: 600px)" srcset="assets/healthcare-small.svg">
-  <img src="assets/healthcare.svg" width="100%" alt="Software engineer. Full stack development for healthcare. Next.js, TypeScript, Node.js and Supabase.">
+  <source media="(max-width: 600px)" srcset="assets/health-gov-small.svg">
+  <img src="assets/health-gov.svg" width="100%" alt="Software engineer. Full stack development for healthcare and government. Next.js, TypeScript, Node.js and Supabase.">
 </picture></a>
 
 **Email:** [frrkh00@gmail.com](mailto:frrkh00@gmail.com)
 
-### I build healthcare software for problems that off-the-shelf tools leave unsolved
+### I build healthcare and public sector software for problems that off-the-shelf tools leave unsolved
 
 <table>
   <tr>
@@ -15,6 +15,10 @@
   <tr>
     <td valign="top"><b>Security designed around HIPAA</b><br>Patient privacy enforced inside the database, so a bug in the app does not expose another clinic's data.</td>
     <td valign="top"><b>Large files, fast</b><br>A 5,000-claim payment file read and posted in under 3 seconds.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Government rules as software</b><br>Works out who qualifies for benefits, cites the regulation behind every figure, and re-checks everyone when a rule changes.</td>
+    <td valign="top"><b>Accessibility (WCAG 2.1 AA)</b><br>Built to the standard US state and local governments have to meet, with automated and keyboard tests. English and Spanish.</td>
   </tr>
 </table>
 
