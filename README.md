@@ -1,5 +1,7 @@
 # Hi, I'm Farrukh
 
+**Email:** [frrkh00@gmail.com](mailto:frrkh00@gmail.com)
+
 I'm a full stack developer working with Next.js, TypeScript, Supabase and Node.js. I'm also a WordPress and Shopify specialist and CMS expert.
 
 ## Projects to look at
@@ -31,9 +33,3 @@ The code for these two is private.
 **Websites and stores:** WordPress, WooCommerce, Shopify, Webflow, Framer
 
 I use AI coding tools, and I review and test what I ship.
-
-## Work with me
-
-[Hire me on Upwork](https://www.upwork.com/freelancers/farrukhnasir)<br>
-[LinkedIn](https://www.linkedin.com/in/fmn00)<br>
-[frrkh00@gmail.com](mailto:frrkh00@gmail.com)
