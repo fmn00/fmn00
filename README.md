@@ -1,16 +1,23 @@
 <a href="mailto:frrkh00@gmail.com"><picture>
   <source media="(max-width: 600px)" srcset="assets/banner-small.svg">
-  <img src="assets/banner.svg" width="100%" alt="Full stack developer: Next.js, TypeScript, Node.js and Supabase. WordPress and Shopify specialist, CMS expert.">
+  <img src="assets/banner.svg" width="100%" alt="Software engineer, full stack development: Next.js, TypeScript, Node.js and Supabase. WordPress, Shopify and CMS expert.">
 </picture></a>
 
 **Email:** [frrkh00@gmail.com](mailto:frrkh00@gmail.com)
 
 ### What I can build for you
 
-| Web apps | Websites and stores |
-| :-- | :-- |
-| **Customer portals and dashboards**<br>Logins, roles, reports | **WordPress**<br>Custom themes, Elementor, WooCommerce |
-| **Business systems**<br>Booking, billing, inventory, leads | **Shopify**<br>Custom sections, theme changes, store setup |
-| **Databases and APIs**<br>PostgreSQL, Supabase, Node.js | **Other platforms**<br>Webflow, Framer, Wix, Squarespace |
+<table>
+  <tr>
+    <td width="50%"><b>Customer portals and dashboards</b><br>Logins, roles and permissions, reports</td>
+    <td width="50%"><b>Business systems</b><br>Booking, billing, inventory, lead management</td>
+  </tr>
+  <tr>
+    <td><b>Databases and APIs</b><br>PostgreSQL, Supabase, Node.js</td>
+    <td><b>Healthcare apps</b><br>Patient records, claims, audit logs</td>
+  </tr>
+</table>
 
-I use AI coding tools, and I review and test what I ship. My work is pinned below.
+I also build and customize WordPress and Shopify sites.
+
+I have a degree in software engineering. I use AI coding tools, and I review and test what I ship. My work is pinned below.
