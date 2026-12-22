@@ -1,6 +1,6 @@
 <a href="mailto:frrkh00@gmail.com"><picture>
-  <source media="(max-width: 600px)" srcset="assets/banner-small.svg">
-  <img src="assets/banner.svg" width="100%" alt="Software engineer, full stack development: Next.js, TypeScript, Node.js and Supabase. WordPress, Shopify and CMS expert.">
+  <source media="(max-width: 600px)" srcset="assets/software-engineer-small.svg">
+  <img src="assets/software-engineer.svg" width="100%" alt="Software engineer, full stack development: Next.js, TypeScript, Node.js and Supabase. WordPress, Shopify and CMS expert.">
 </picture></a>
 
 **Email:** [frrkh00@gmail.com](mailto:frrkh00@gmail.com)
